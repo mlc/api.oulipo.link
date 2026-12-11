@@ -15,12 +15,12 @@
   },
   "devDependencies": {
     "@tsconfig/node24": "24.0.6",
-    "@types/aws-lambda": "8.10.164",
-    "@types/node": "24.19.2",
+    "@types/aws-lambda": "8.10.165",
+    "@types/node": "24.19.5",
     "esbuild": "0.28.2",
     "husky": "9.1.7",
-    "lint-staged": "17.6.1",
-    "prettier": "3.10.1",
+    "lint-staged": "17.7.0",
+    "prettier": "3.10.2",
     "typescript": "6.0.3"
   },
   "browserslist": [
